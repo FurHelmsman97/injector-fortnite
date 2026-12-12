@@ -1,0 +1,8 @@
+# rujk-f885c6
+*.pyc
+.venv/
+Thumbs.db
+.DS_Store
+*.tsbuildinfo
+# w2fr-d11f
+# dskdns
