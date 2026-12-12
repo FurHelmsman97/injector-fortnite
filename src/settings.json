@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "*.ts"
+  ],
+  "rev": "dxbt-aac8"
+}
+# gvncg9
