@@ -1,0 +1,16 @@
+{
+  "build": "rujk-f885c6",
+  "stack": [
+    "csharp",
+    "python",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 677,
+  "rev": "eyu4-8ed1"
+}
+# ac7ab3
