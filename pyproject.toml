@@ -1,0 +1,18 @@
+[project]
+name = "injector-fortnite"
+version = "0.3.0"
+description = "Sample preset printer for Fortnite"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+injector-fortnite = "injector_fortnite.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# gxvw-e139
+# ecsgkb
